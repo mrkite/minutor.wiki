@@ -1,40 +1,56 @@
 `-w <path-to-world>`
 `--world <path-to-world>`
 
-Load a world at <path-to-world>. The path has to point to the _world_ folder of that world.
+Load a world at `<path-to-world>`. The path has to point to the _world_ folder of that world.
+
+***
 
 `-j <X> <Z>`
 `--jump <X> <Z>`
 
 Jump to given `<X,Z>` location.
 
+***
+
 `-y <Y>`
 `--depth <Y>`
 
 Set the depth slider to a depth layer of `<Y>`.
 
+***
+
 `-L`
 `--lighting`
 
-Switch on the [lighting mode](Rendering-Options#Lighting).
+Switch on the [lighting mode](Rendering-Options#lighting).
+
+***
 
 `-M`
 `--mobspawning`
 
-Switch on the [mob spawning mode](Rendering-Options#Mob-spawning).
+Switch on the [mob spawning mode](Rendering-Options#mob-spawning).
+
+***
 
 `-D`
 `--depthshading`
 
-Switch on the [depth shading mode](Rendering-Options#Depth-Shading).
+Switch on the [depth shading mode](Rendering-Options#depth-shading).
+
+***
 
 `--regionchecker`
 
 Add a checkerboard pattern for region files (512x512 blocks).
 
+***
+
 `--chunkchecker`
 
 Add a checkerboard pattern for chunks (16x16 blocks).
+
+***
 
 `-s <path-to-image>`
 `--savepng <path-to-image>`

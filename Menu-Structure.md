@@ -9,12 +9,12 @@ View
  * Jump to Spawn
  * Jump to Player
  * Dimension
- * [Lighting](Rendering-Options#Lighting)
- * [Mob spawning](Rendering-Options#Mob-spawning)
- * [Cave Mode](Rendering-Options#Cave-Mode)
- * [Depth Shading](Rendering-Options#Depth-Shading)
- * [Structure Overlay](Structure-Overlay)
- * [Entity Overlay](Entity-Overlay)
+ * [Lighting](Rendering-Options#lighting)
+ * [Mob spawning](Rendering-Options#mob-spawning)
+ * [Cave Mode](Rendering-Options#cave-mode)
+ * [Depth Shading](Rendering-Options#depth-shading)
+ * [Structure Overlay](Structure-Overlays)
+ * [Entity Overlay](Entity-Overlays)
  * Refresh
  * Manage Definitions
 
