@@ -2,7 +2,7 @@
 Lighting mode showns the current lighting conditions. So dark areas get
 rendered darker and lit areas brighter.
 
-[[images/minutor_light.png]
+[[images/minutor_light.png]]
 
 ## Mob Spawning
 Mob Spawning shows blocks that allow hostile Mobs to spawn with an purple
@@ -10,7 +10,7 @@ overlay. This is mostely influenced by the light conditions, but the actual
 spawn decision code from Minecraft is also evaluated to calculate this
 overlay.
 
-[[images/minutor_mobs.png]
+[[images/minutor_mobs.png]]
 
 ## Cave Mode
 Cave Mode renders caves hidden below the surface with a very dark shade.
