@@ -1,5 +1,3 @@
-# Minutor available Rendering Options
-
 ## Lighting
 ![](images/minutor_light.png)
 
@@ -11,4 +9,3 @@ not implemented jet
 
 ## Depth Shading
 description will follow
-

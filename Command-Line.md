@@ -1,0 +1,42 @@
+`-w <path-to-world>`
+`--world <path-to-world>`
+
+Load a world at <path-to-world>. The path has to point to the _world_ folder of that world.
+
+`-j <X> <Z>`
+`--jump <X> <Z>`
+
+Jump to given `<X,Z>` location.
+
+`-y <Y>`
+`--depth <Y>`
+
+Set the depth slider to a depth layer of `<Y>`.
+
+`-L`
+`--lighting`
+
+Switch on the [lighting mode](Rendering-Options#Lighting).
+
+`-M`
+`--mobspawning`
+
+Switch on the [mob spawning mode](Rendering-Options#Mob-spawning).
+
+`-D`
+`--depthshading`
+
+Switch on the [depth shading mode](Rendering-Options#Depth-Shading).
+
+`--regionchecker`
+
+Add a checkerboard pattern for region files (512x512 blocks).
+
+`--chunkchecker`
+
+Add a checkerboard pattern for chunks (16x16 blocks).
+
+`-s <path-to-image>`
+`--savepng <path-to-image>`
+
+Save a PNG image of the current map with name `<path-to-image>` and quit afterwards. This is intended for batch processing. It has to be the last parameter on the command line.
