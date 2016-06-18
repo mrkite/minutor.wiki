@@ -8,6 +8,6 @@ In this Wiki you will find a detailed description of all features.
 * [Command Line Syntax](Command-Line)
 * [How to Build from Source](Self-Compile)
 
-![](images/minutor1.png)
+[[images/minutor1.png]]
 
 As a sidenote: all world images used in this Wiki are generated with Minecraft 1.10 and Minutor as seed. This seed generates an amazing village to the north, very similar to the flying islands in Avatar.
