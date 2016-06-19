@@ -22,7 +22,7 @@ Jump to given `<X,Z>` location.
 `-y <Y>`
 `--depth <Y>`
 
-Set the depth slider to a depth layer of `<Y>`.
+Set the depth slider to a [depth layer](Home#effect-of-the-depth-slider) of `<Y>`.
 
 ***
 

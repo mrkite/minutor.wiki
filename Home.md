@@ -1,5 +1,6 @@
-Minutor is an easy to use mapping tool for Minecraft. It is fast, portable, and expandable.
-In this Wiki you will find a detailed description of all features.
+Minutor is an easy to use mapping tool for Minecraft. It is fast, portable,
+and expandable. In this Wiki you will find a detailed description of all
+features.
 
 * [Menu structure](Menu-Structure)
 * [Rendering Options](Rendering-Options)
@@ -10,4 +11,11 @@ In this Wiki you will find a detailed description of all features.
 
 [[images/minutor1.png]]
 
-As a sidenote: all world images used in this Wiki are generated with Minecraft 1.10 and Minutor as seed. This seed generates an amazing village to the north, very similar to the flying islands in Avatar.
+###### Effect of the depth slider:
+[[images/minutorY.gif]]
+
+
+###### Sidenote:
+All world images used in this Wiki are generated with Minecraft 1.10 and
+Minutor as seed. This seed generates an amazing village to the north, very
+similar to the flying islands in Avatar.
