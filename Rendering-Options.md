@@ -1,5 +1,5 @@
 ## Lighting
-Lighting mode showns the current lighting conditions. So dark areas get
+Lighting mode shows the current lighting conditions. So dark areas get
 rendered darker and lit areas brighter.
 
 [[images/minutor_light.png]]
@@ -18,7 +18,7 @@ Cave Mode renders caves hidden below the surface with a very dark shade.
 not implemented jet
 
 ## Depth Shading
-Depth shading renders deeper areas darker thatn higher ones. This helps
-to distinguish large hills, caverns and high differences in general.
+Depth shading renders deeper areas darker than higher ones. This helps
+to distinguish large hills, caverns and surface hight differences in general.
 
 image to follow...

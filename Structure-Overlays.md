@@ -10,3 +10,7 @@ The available Overlays are determined automatically based on the present
 Structures in the Minecraft world. The color code is automatically derived
 from the Minecraft internal name of that Structure. So it should cover all
 Structures in future Minecraft versions.
+
+Sometimes it is hard to notice very small Structures like Iglu, Well or
+Witch Hut. Additionaly many Structures are named by Minecraft as Temple
+and therefore share the same Overlay type.

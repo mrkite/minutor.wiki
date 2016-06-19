@@ -1,3 +1,10 @@
+Many options of Minutor can be set also via the command line interface. This
+is especially usefull, when doing batch processing for automatic image creation
+or when you prefer to have a personalised start location. The options have long
+descriptive and short versions which can be used arbitrary.
+
+***
+
 `-w <path-to-world>`
 `--world <path-to-world>`
 
