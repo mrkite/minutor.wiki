@@ -6,17 +6,20 @@ Use QtCreator (Qt5 version) and open minutor.pro
 
 ## Building on Windows
 
-### OpenSSL support
+### optional OpenSSL support
 
 For automatic definition file update from HTTPS URLs, it is necessary to download OpenSSL 1.0.* sources and build Qt with support for OpenSSL.
 ```
 cd C:\Qt
-git clone https://github.com/openssl/openssl.git
-cd openssl
-git checkout OpenSSL_1_0_2j
+git clone -b OpenSSL_1_0_2-stable --single-branch https://github.com/openssl/openssl.git
+
+# use a Visual Studio 64bit development console for these commands
+cd C:\Qt\openssl
 .\ms\do_win64a.bat
-nmake -f ms\nt.mak
-nmake -f ms\ntdll.mak
+# build libraries
+nmake -f .\ms\nt.mak
+# build DLLs
+nmake -f .\ms\ntdll.mak
 ```
 
 ### static compile of Qt library
@@ -33,10 +36,14 @@ Next find `QMAKE_CFLAGS_*` and change `-MD` to `-MT` and `-MDd` to `-MTd`.
 
 Open your developer command prompt (64-bit), cd into the qtbase folder and run:
 
-```bat
-configure -prefix %CD% -debug-and-release -opensource -confirm-license
-	-platform win32-msvc2013 -nomake tests -nomake examples
-	-opengl desktop -static
+```
+configure -debug-and-release -static
+    -opensource -confirm-license
+    -platform win32-msvc2015
+    -nomake tests -nomake examples -no-angle
+    -opengl desktop
+    -openssl -I C:\Qt\openssl\inc32
+
 nmake
 ```
 
@@ -47,9 +54,9 @@ This should make a static Qt5 with both debug and release libraries. Now in QtCr
 
 Then switch over to Kits and make a new kit that uses the Qt version you just created.  Again, there will be a warning flag for the same reasons as before, ignore it.
 
-### Compile Minutor
+### and finally compile Minutor
 
-Now compile Minutor using the static Kit. You should end up with a statically linked minutor.exe which doesn't require any Qt DLLs to run.
+Now compile Minutor using the static Kit. You should end up with a statically linked minutor.exe which doesn't require any Qt DLLs to run. Place OpenSSL DLLs libeay32.dll and ssleay32.dll (yes 32, even for 64bit) in the same folder as minutor.exe.
 
 
 ## Building for Linux
