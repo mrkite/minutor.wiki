@@ -8,13 +8,14 @@ Use QtCreator (Qt5 version) and open minutor.pro
 
 ### optional OpenSSL support
 
-For automatic definition file update from HTTPS URLs, it is necessary to download OpenSSL 1.0.* sources and build Qt with support for OpenSSL.
+For automatic definition file update from HTTPS URLs, it is necessary to download OpenSSL 1.0.* sources and build Qt with support for OpenSSL. A working Perl installation is necessary during configuration of OpenSSL.
 ```
 cd C:\Qt
 git clone -b OpenSSL_1_0_2-stable --single-branch https://github.com/openssl/openssl.git
 
 # use a Visual Studio 64bit development console for these commands
 cd C:\Qt\openssl
+perl Configure VC-WIN64A
 .\ms\do_win64a.bat
 # build libraries
 nmake -f .\ms\nt.mak
