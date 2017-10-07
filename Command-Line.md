@@ -59,6 +59,13 @@ Add a checkerboard pattern for chunks (16x16 blocks).
 
 ***
 
+`-r <Xmin Xmax Zmin Zmax>`
+`--exportrange <Xmin Xmax Zmin Zmax>`
+
+Define a range to be used for PNG export. Numbers are given in X/Z Block coordinates but rounded to full chunks for export. They are inclusive, so the first Chunk is defined by `--exportrange 0 15 0 15`.
+
+***
+
 `-s <path-to-image>`
 `--savepng <path-to-image>`
 
