@@ -22,6 +22,9 @@ nmake -f .\ms\nt.mak
 # build DLLs
 nmake -f .\ms\ntdll.mak
 ```
+This will create two .DLLs in folder out32dll: libeay32.dll and ssleay32.dll (32 even for 64bit libraries)
+Copy these files into the same folder than Minutor.exe (e.g. the Debug or Release folder).
+
 
 ### static compile of Qt library
 
