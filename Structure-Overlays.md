@@ -3,7 +3,7 @@ Overlays.
 
 [[images/minutor_structures.png]]
 
-The above image shows an Ocean Monument and a Mineshaft at the border of
+The above image shows a Village and some Mineshaft at the border of
 the known map.
 
 The available Overlays are determined automatically based on the present

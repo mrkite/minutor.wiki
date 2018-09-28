@@ -13,6 +13,7 @@ View
  * [Mob spawning](Rendering-Options#mob-spawning)
  * [Cave Mode](Rendering-Options#cave-mode)
  * [Depth Shading](Rendering-Options#depth-shading)
+ * [Biome Colors](Rendering-Options#biome-colors)
  * [Structure Overlay](Structure-Overlays)
  * [Entity Overlay](Entity-Overlays)
  * Refresh => _refresh the current view_

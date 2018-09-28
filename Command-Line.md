@@ -8,7 +8,8 @@ descriptive and short versions which can be used arbitrary.
 `-w <path-to-world>`
 `--world <path-to-world>`
 
-Load a world at `<path-to-world>`. The path has to point to the _world_ folder of that world.
+Load a world at `<path-to-world>`.
+The path has to point to the _world_ folder of that world.
 
 ***
 
@@ -50,23 +51,29 @@ Switch on the [depth shading mode](Rendering-Options#depth-shading).
 `--regionchecker`
 
 Add a checkerboard pattern for region files (512x512 blocks).
+Used only during saving PNG image.
 
 ***
 
 `--chunkchecker`
 
 Add a checkerboard pattern for chunks (16x16 blocks).
+Used only during saving PNG image.
 
 ***
 
 `-r <Xmin Xmax Zmin Zmax>`
 `--exportrange <Xmin Xmax Zmin Zmax>`
 
-Define a range to be used for PNG export. Numbers are given in X/Z Block coordinates but rounded to full chunks for export. They are inclusive, so the first Chunk is defined by `--exportrange 0 15 0 15`.
+Define a range to be used for PNG export. Numbers are given in X/Z Block
+coordinates but rounded to full chunks for export. They are inclusive, so
+the first Chunk is defined by `--exportrange 0 15 0 15`.
 
 ***
 
 `-s <path-to-image>`
 `--savepng <path-to-image>`
 
-Save a PNG image of the current map with name `<path-to-image>` and quit afterwards. This is intended for batch processing. It has to be the last parameter on the command line.
+Save a PNG image of the current map with name `<path-to-image>` and quit
+afterwards. This is intended for batch processing. It has to be the last
+parameter on the command line.

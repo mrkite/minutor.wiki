@@ -15,10 +15,15 @@ overlay.
 ## Cave Mode
 Cave Mode renders caves hidden below the surface with a very dark shade.
 
-not implemented jet
+[[images/minutor_cave.png]]
 
 ## Depth Shading
 Depth shading renders deeper areas darker than higher ones. This helps
 to distinguish large hills, caverns and surface hight differences in general.
 
-image to follow...
+[[images/minutor_depth.png]]
+
+## Biome Colors
+Use AMIDST colors to highlight Biomes.
+
+[[images/minutor_biome.png]]
