@@ -8,7 +8,7 @@ Use QtCreator (Qt5 version) and open minutor.pro
 
 ### optional OpenSSL support
 
-For automatic definition file updates to be working with HTTPS URLs, it is necessary to download OpenSSL 1.*.* sources and build Qt with support for OpenSSL. As prerequisites you have to install these tools (and add them to PATH):
+For automatic definition file updates to be working with HTTPS URLs, it is necessary to download OpenSSL 1.0.2 sources and build Qt with support for OpenSSL. As prerequisites you have to install these tools (and add them to PATH):
 * [Active Perl](https://www.activestate.com/products/activeperl/)
 * [NASM](https://www.nasm.us/)
 ```
