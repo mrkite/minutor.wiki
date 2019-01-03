@@ -11,14 +11,15 @@ Use QtCreator (Qt5 version) and open minutor.pro
 For automatic definition file updates to be working with HTTPS URLs, it is necessary to download OpenSSL 1.0.2 sources and build Qt with support for OpenSSL. As prerequisites you have to install these tools (and add them to PATH):
 * [Active Perl](https://www.activestate.com/products/activeperl/)
 * [NASM](https://www.nasm.us/)
+##### OpenSSL 1.0.2 (with Qt 5.6.x - 5.12.0)
 ```
 # we place all files near Qt sources
 cd C:\Qt
-# clone the desired OpenSSL branch (everything from 1.0.0 upwards is claimed to be compatible with Qt, but 1.1.1 is not working currently)
+# clone the desired OpenSSL branch
+# (everything from 1.0.0 upwards is claimed to be compatible with Qt, but 1.1.1 is not working currently)
 git clone -b OpenSSL_1_0_2-stable --single-branch https://github.com/openssl/openssl.git OpenSSL_1_0_2
-git clone -b OpenSSL_1_1_1-stable --single-branch https://github.com/openssl/openssl.git OpenSSL_1_1_1
 
-#### OpenSSL 1.0.2 (with Qt 5.6.x - 5.12.0)
+
 # use a Visual Studio 64bit development console for these commands
 cd C:\Qt\OpenSSL_1_0_2
 perl Configure VC-WIN64A
@@ -27,10 +28,16 @@ perl Configure VC-WIN64A
 nmake -f .\ms\nt.mak
 # build DLLs
 nmake -f .\ms\ntdll.mak
-
+```
 This will create two .DLLs in folder out32dll: libeay32.dll and ssleay32.dll (named with 32 even for 64bit libraries). Copy these files into the same folder than Minutor.exe (e.g. the Debug or Release folder).
 
-#### OpenSSL 1.1.1 (with Qt 5.12.1)
+##### OpenSSL 1.1.1 (with Qt 5.12.1)
+```
+# we place all files near Qt sources
+cd C:\Qt
+# clone the desired OpenSSL branch (everything from 1.0.0 upwards is claimed to be compatible with Qt)
+git clone -b OpenSSL_1_1_1-stable --single-branch https://github.com/openssl/openssl.git OpenSSL_1_1_1
+
 # use a Visual Studio 64bit development console for these commands
 mkdir OpenSSL_1_1_1-build
 cd C:\Qt\OpenSSL_1_1_1-build
