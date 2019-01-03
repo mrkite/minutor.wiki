@@ -47,7 +47,7 @@ Copy these files into the same folder than Minutor.exe (e.g. the Debug or Releas
 
 Download the Qt 5.x sourcecode.
 
-Unzip it wherever you wish, it's a large file and contains a lot of nested subdirectories, so you'll probably want to put it in <samp>C:\Qt\</samp> or something similar since you could end up running into Windows' path-length limitations otherwise.
+Unzip it wherever you wish, it's a large file and contains a lot of nested subdirectories, so you'll probably want to put it in <samp>C:\Qt\\</samp> or something similar since you could end up running into Windows' path-length limitations otherwise.
 
 Now edit <samp>qtbase\mkspecs\common\msvc-desktop.conf</samp>
 
