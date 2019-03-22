@@ -118,17 +118,18 @@ $ pbuilder-dist vivid build *.dsc
 
 ## Building on OSX
 
-Make a static compile of Qt 5.5:
+Make a static compile of Qt 5.12:
 
 
 ```console
-$ git clone https://code.qt.io/qt/qt5.git
+$ git clone https://github.com/qt5.git
 $ cd qt5
 $ perl init-repository --module-subset=default,-qtwebkit,-qtwebkit-examples,-qtwebengine
 (wait forever)
 $ git checkout 5.5
-$ ./configure -prefix $PWD -opensource -confirm-license -nomake tests -nomake
-examples -release -static
+$ ./configure -prefix $PWD/qtbase -opensource -confirm-license -nomake tests -nomake
+examples -securetransport -hostprefix $PWD/qtbase -release -static
+$ ln -s qtbase/include .
 $ make
 (wait forever)
 ```
