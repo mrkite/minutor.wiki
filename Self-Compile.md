@@ -109,10 +109,10 @@ $ debuild
 To make a package for another distribution:
 
 ```console
-$ pbuilder-dist vivid create   # called only once to generate environment
+$ pbuilder-dist bionic create   # called only once to generate environment
 $ debuild -S -us -uc
 $ cd ..
-$ pbuilder-dist vivid build *.dsc
+$ pbuilder-dist bionic build *.dsc
 ```
 
 
@@ -126,7 +126,6 @@ $ git clone https://github.com/qt5.git
 $ cd qt5
 $ perl init-repository --module-subset=default,-qtwebkit,-qtwebkit-examples,-qtwebengine
 (wait forever)
-$ git checkout 5.5
 $ ./configure -prefix $PWD/qtbase -opensource -confirm-license -nomake tests -nomake
 examples -securetransport -hostprefix $PWD/qtbase -release -static
 $ ln -s qtbase/include .
