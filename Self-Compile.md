@@ -122,7 +122,7 @@ Make a static compile of Qt 5.12:
 
 
 ```console
-$ git clone https://github.com/qt5.git
+$ git clone https://github.com/qt/qt5.git
 $ cd qt5
 $ perl init-repository --module-subset=default,-qtwebkit,-qtwebkit-examples,-qtwebengine
 (wait forever)
