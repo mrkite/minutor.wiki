@@ -126,8 +126,7 @@ $ git clone https://github.com/qt/qt5.git
 $ cd qt5
 $ perl init-repository --module-subset=default,-qtwebkit,-qtwebkit-examples,-qtwebengine
 (wait forever)
-$ ./configure -prefix $PWD/qtbase -opensource -confirm-license -nomake tests -nomake
-examples -securetransport -hostprefix $PWD/qtbase -release -static
+$ ./configure -prefix $PWD/qtbase -opensource -confirm-license -nomake tests -nomake examples -securetransport -hostprefix $PWD/qtbase -release -static
 $ ln -s qtbase/include .
 $ make
 (wait forever)
