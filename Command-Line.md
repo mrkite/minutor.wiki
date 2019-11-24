@@ -12,56 +12,66 @@ Load a world at `<path-to-world>`.
 The path has to point to the _world_ folder of that world.
 
 ***
-
 `-j <X> <Z>`
 `--jump <X> <Z>`
 
 Jump to given `<X,Z>` location.
 
 ***
-
 `-y <Y>`
 `--depth <Y>`
 
 Set the depth slider to a [depth layer](Home#effect-of-the-depth-slider) of `<Y>`.
 
 ***
-
 `-L`
 `--lighting`
 
 Switch on the [lighting mode](Rendering-Options#lighting).
 
 ***
-
 `-M`
 `--mobspawning`
 
 Switch on the [mob spawning mode](Rendering-Options#mob-spawning).
 
 ***
-
 `-D`
 `--depthshading`
 
 Switch on the [depth shading mode](Rendering-Options#depth-shading).
 
 ***
+`-B`
+`--biomecolors`
 
+Switch on the [biome colors](Rendering-Options#biome-colors).
+
+***
+`-G`
+`--seaground`
+
+Switch on the [sea ground mode](Rendering-Options#sea-ground-mode).
+
+***
+`-sl`
+`--singlelayer`
+
+Switch on the [single layer](Rendering-Options#single-layer).
+
+***
 `--regionchecker`
 
 Add a checkerboard pattern for region files (512x512 blocks).
 Used only during saving PNG image.
 
 ***
-
 `--chunkchecker`
 
 Add a checkerboard pattern for chunks (16x16 blocks).
 Used only during saving PNG image.
 
 ***
-
 `-r <Xmin Xmax Zmin Zmax>`
 `--exportrange <Xmin Xmax Zmin Zmax>`
 
@@ -70,7 +80,6 @@ coordinates but rounded to full chunks for export. They are inclusive, so
 the first Chunk is defined by `--exportrange 0 15 0 15`.
 
 ***
-
 `-s <path-to-image>`
 `--savepng <path-to-image>`
 
