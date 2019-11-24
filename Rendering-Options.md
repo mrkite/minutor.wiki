@@ -27,3 +27,13 @@ to distinguish large hills, caverns and surface hight differences in general.
 Use AMIDST colors to highlight Biomes.
 
 [[images/minutor_biome.png]]
+
+## Sea Ground Mode
+Omit all fluid blocks like Water and Lava. This enables to see e.g. the sea-ground.
+
+[[images/minutor_seaground.png]]
+
+## Single Layer
+Render only the layer at current View-Depth. Can be used to create build instructions.
+
+[[images/minutor_singlelayer.png]]
