@@ -15,7 +15,8 @@ So judge if you trust this or use an external virus scanner after download!
 ## Automatic Builds
 There are also automatic Builds which are generated directly on Github. For each Push
 or Pull Request automatic CI workflow is triggered for all supported operation systems.
-You can find the corresponding Binaries by clicking on the green tick symbol.
+You can find the corresponding Binaries by selecting the [Actions tab](https://github.com/mrkite/minutor/actions)
+above and clicking on the most recent successful build.
 
 These versions are dynamically linked. Therefore you have to install a corresponding
 Qt version on your computer. Automatic definition update will also not work for them.
