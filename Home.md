@@ -7,7 +7,6 @@ features.
 * [Entity Overlays](Entity-Overlays)
 * [Structure Overlays](Structure-Overlays)
 * [Command Line Syntax](Command-Line)
-* [How to Build from Source](Self-Compile)
 
 [[images/minutor1.png]]
 
