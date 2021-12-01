@@ -17,9 +17,21 @@ View
  * [Structure Overlay](Structure-Overlays)
  * [Entity Overlay](Entity-Overlays)
  * Refresh => _refresh the current view_
- * Manage Definitions
+
+Overlay
+ * Structure Overlays
+   * (automatically filled based on structures found in world)
+ * Entity Overlays
+   * Passive => show Entities that are harmless to player
+   * Hostile => show Entities that attack the player
+   * Others => show all other types of Entities
+   * Items => show Items that are waiting to despawn
+
+Search
+ * Search for Entity => open search dialog for Entities
+ * Search for Block => open search dialog for Blocks
 
 Help
  * About
- * Settings
- * Check for Updates
+ * Settings => contains also the definition update
+ * Manage Definitions
