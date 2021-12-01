@@ -15,6 +15,7 @@ Recent Minecraft uses only UUIDs to identify players. To be able to show "Jump t
 Minutor has to get the information which player name belongs to the UUID.
 
 This query is done via a Mojang API, so Mojang can track your request, UUID and IP.
+
 It is the same information Minecraft may collect each time a player logs into a multiplayer world.
 
 Each player UUID is only queried once! Afterwards this information is locally
