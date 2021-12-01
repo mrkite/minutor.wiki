@@ -14,14 +14,14 @@ View
  * [Cave Mode](Rendering-Options#cave-mode)
  * [Depth Shading](Rendering-Options#depth-shading)
  * [Biome Colors](Rendering-Options#biome-colors)
- * [Structure Overlay](Structure-Overlays)
- * [Entity Overlay](Entity-Overlays)
+ * [Sea Ground Mode](Rendering-Options#sea-ground-mode)
+ * [Single Layer](Rendering-Options#single-layer)
  * Refresh => _refresh the current view_
 
 Overlay
- * Structure Overlays
+ * [Structure Overlays](Structure-Overlays)
    * (automatically filled based on structures found in world)
- * Entity Overlays
+ * [Entity Overlays](Entity-Overlays)
    * Passive => show Entities that are harmless to player
    * Hostile => show Entities that attack the player
    * Others => show all other types of Entities
