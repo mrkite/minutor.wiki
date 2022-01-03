@@ -42,7 +42,7 @@ git clone -b OpenSSL_1_1_1-stable --single-branch https://github.com/openssl/ope
 mkdir OpenSSL_1_1_1-build
 cd C:\Qt\OpenSSL_1_1_1-build
 # configure Visual Studio Compiler (ignore nmake.exe missing warning)
-perl C:\Qt\OpenSSL_1_1_1\Configure VC-WIN64A
+perl C:\Qt\OpenSSL_1_1_1\Configure VC-WIN64A --prefix=C:\Qt\OpenSSL_1_1_1-build --openssldir=C:\Qt\OpenSSL_1_1_1-build
 # build libraries & DLLs
 nmake build_libs
 ```
