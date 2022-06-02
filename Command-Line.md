@@ -16,6 +16,14 @@ Load a world at `<path-to-world>`.
 The path has to point to the _world_ folder of that world.
 
 ***
+
+`-dim <dimension-name>`
+`--dimension <namespace:dimension-name>`
+
+View `<dimension-name>` instead of minecraft:overworld.
+Namespace prefix has to be given for custom dimensions.
+
+***
 `-j <X> <Z>`
 `--jump <X> <Z>`
 
